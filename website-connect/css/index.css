@@ -1,0 +1,97 @@
+/* ============================================
+   BestBuddies Pet Grooming - Index Page Styles
+   ============================================ */
+
+/* Hero Section Enhancements */
+.hero {
+  text-align: center;
+  padding: 4rem 0;
+  background: linear-gradient(135deg, rgba(18, 18, 18, 0.05), rgba(72, 72, 72, 0.12));
+  border-radius: var(--radius);
+  margin-bottom: 3rem;
+}
+
+.hero h1 {
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, var(--gray-900), var(--gray-600));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: var(--gray-600);
+  margin-bottom: 2rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Services Section */
+#services .grid {
+  margin-top: 2rem;
+}
+
+#services .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#services .card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Reviews Section */
+#testimonials .card {
+  transition: transform 0.3s ease;
+}
+
+#testimonials .card:hover {
+  transform: translateY(-2px);
+}
+
+#testimonials .card-body p {
+  font-style: italic;
+  margin-bottom: 1rem;
+  color: var(--gray-700);
+}
+
+/* Booking Policy Card */
+.section .card[style*="border: 2px solid #000"] {
+  border: 2px solid #000 !important;
+  background: #fff !important;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .hero {
+    padding: 2rem 0;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  #services .grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+

@@ -1,0 +1,163 @@
+/* ============================================
+   BestBuddies Pet Grooming - Customer Dashboard Styles
+   ============================================ */
+
+/* Customer Layout */
+.customer-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.9fr) minmax(0, 2fr) minmax(260px, 1fr);
+  gap: 1.75rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  padding-bottom: 2.5rem;
+  box-sizing: border-box;
+  align-items: flex-start;
+}
+
+.customer-layout > div {
+  width: 100%;
+}
+
+/* Sidebar Styling */
+.customer-layout .sidebar {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.sidebar-menu a.active {
+  background: linear-gradient(135deg, rgba(18, 18, 18, 0.08), rgba(72, 72, 72, 0.08));
+  color: var(--gray-900);
+  font-weight: 600;
+}
+
+/* Booking Cards */
+.booking-card {
+  margin-bottom: 1.5rem;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.booking-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+/* Grooming Gallery */
+.journal-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.journal-photos figure {
+  margin: 0;
+  text-align: center;
+}
+
+.journal-photos img {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Review Section */
+.review-section {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--gray-200);
+}
+
+.rating-stars {
+  display: flex;
+  gap: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.rating-stars .star {
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #ddd;
+  transition: color 0.2s ease;
+}
+
+.rating-stars .star:hover {
+  color: #FFD700;
+}
+
+.review-feed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.review-card {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background: var(--white);
+  overflow: hidden;
+  min-height: 100%;
+}
+
+.review-card figure {
+  margin: 0;
+}
+
+.review-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.review-card-content {
+  padding: 1rem;
+}
+
+.review-card-meta {
+  font-size: 0.85rem;
+  color: var(--gray-500);
+  margin-top: 0.5rem;
+}
+
+.show-more-note {
+  font-size: 0.85rem;
+  color: var(--gray-600);
+  margin-top: 0.75rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 992px) {
+  .customer-layout {
+    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+    padding: 0 1rem 2rem;
+  }
+
+  .customer-layout .sidebar {
+    position: relative !important;
+    top: auto !important;
+    margin-bottom: 1.5rem;
+    order: 1;
+  }
+
+  .customer-layout > div:nth-child(2) {
+    order: 2;
+  }
+
+  .customer-layout > div:last-child {
+    order: 3;
+  }
+
+  .journal-photos {
+    grid-template-columns: 1fr;
+  }
+}
+

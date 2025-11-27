@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BestBuddies Pet Grooming - Premium Grooming for Pets</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="index.html">
+        <img src="assets/logo.png" alt="BestBuddies logo" class="logo-mark">
+        <div class="logo-text">
+          <span class="logo-wordmark">BestBuddies Pet Grooming</span>
+        </div>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#services" onclick="event.preventDefault(); document.getElementById('services').scrollIntoView({behavior: 'smooth'});">Services</a></li>
+        <li><a href="index.html#testimonials" onclick="event.preventDefault(); document.getElementById('testimonials').scrollIntoView({behavior: 'smooth'});">Reviews</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="#" onclick="handleBookNow()" class="btn btn-primary" style="background: #000; color: #fff; border: 2px solid #000;">Book Now</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-drawer-overlay"></div>
+    <div class="mobile-drawer">
+      <div class="mobile-drawer-header">
+        <a class="logo" href="index.html" style="display: flex; align-items: center; gap: 0.85rem;">
+          <img src="assets/logo.png" alt="BestBuddies logo" class="logo-mark" style="width: 48px; height: 48px;">
+          <div class="logo-text">
+            <span class="logo-wordmark" style="font-size: 1rem;">BestBuddies Pet Grooming</span>
+          </div>
+        </a>
+        <button class="mobile-drawer-close" aria-label="Close menu">×</button>
+      </div>
+      <ul class="mobile-drawer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#services" onclick="event.preventDefault(); document.getElementById('services').scrollIntoView({behavior: 'smooth'});">Services</a></li>
+        <li><a href="index.html#testimonials" onclick="event.preventDefault(); document.getElementById('testimonials').scrollIntoView({behavior: 'smooth'});">Reviews</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="#" onclick="handleBookNow()">Book Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- Booking Policy - First Section -->
+      <section class="section" style="margin-top: 2rem;">
+        <div class="card" style="background: #fff; border: 2px solid #000;">
+          <h3 style="margin-bottom:0.5rem; color: #000; font-weight: 700;">Important Booking Policy</h3>
+          <p style="color:#000; font-size:0.95rem;">
+            Starting March 17, 2025 we collect a ₱100 booking fee per appointment. It is deductible from your final bill.
+            No refunds for missed bookings. Rescheduling forfeits the fee and requires a new booking fee. Need to lift a ban? Visit the store with your receipt or email BestBuddies@gmail.com
+          </p>
+        </div>
+      </section>
+
+      <!-- Hero Section -->
+      <section class="hero fade-in">
+        <h1>Premium Grooming for Pets</h1>
+        <p>Give your furry friends the care they deserve with our professional grooming services</p>
+        <div class="hero-buttons">
+          <a href="#" onclick="handleBookNow()" class="btn btn-primary btn-lg" style="background: #000; color: #fff; border: 2px solid #000;">Book Now</a>
+          <a href="login.html" class="btn btn-outline btn-lg" style="border: 2px solid #000; color: #000;">Login</a>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="section">
+        <h2 class="section-title">Our Grooming Packages</h2>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title">✂️ Full Package (Basic)</h3>
+              <p>Bath & Dry · Brush/De-Shedding · Hair Cut (Basic) · Nail & Ear Clean · Foot Pad · Cologne</p>
+              <div class="package-includes" style="list-style: none; padding: 0;">
+                <div>₱530 · 5kg & below</div>
+                <div>₱630 · 5.1–8kg</div>
+                <div>₱750 · 8.1–15kg</div>
+                <div>₱800 · 15.1–30kg</div>
+                <div>₱920 · 30kg & above</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title">✂️ Full Package (Trimming & Styling)</h3>
+              <p>Everything in basic plus stylized haircut perfected for show-ready looks.</p>
+              <div class="package-includes" style="list-style: none; padding: 0;">
+                <div>₱630 · 5kg & below</div>
+                <div>₱730 · 5.1–8kg</div>
+                <div>₱880 · 8.1–15kg</div>
+                <div>₱930 · 15.1–30kg</div>
+                <div>₱1,050 · 30kg & above</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title">🧴 Shampoo Bath 'n Bubble</h3>
+              <p>Bath & Dry · Hygiene Trim · Nail/Ear Clean · Brush/De-Shedding · Cologne</p>
+              <div class="package-includes" style="list-style: none; padding: 0;">
+                <div>₱350 · 5kg & below</div>
+                <div>₱450 · 5.1–8kg</div>
+                <div>₱550 · 8.1–15kg</div>
+                <div>₱600 · 15.1–30kg</div>
+                <div>₱700 · 30kg & above</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-3" style="margin-top:1.5rem;">
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title">🚿 Single Services</h3>
+              <p>Quick tune-ups for in-between spa days.</p>
+              <div class="package-includes" style="list-style: none; padding: 0;">
+                <div>Nail Trim · ₱50–₱80</div>
+                <div>Ear Clean · ₱70–₱90</div>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title">🛁 Add-ons</h3>
+              <div class="package-includes" style="list-style: none; padding: 0;">
+                <div>Toothbrush (take-home) · ₱25</div>
+                <div>De-matting session · ₱80–₱250</div>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title">📋 Booking Checklist</h3>
+              <p>Owner’s full name, address, contact number, pet’s name, breed, age, weight, medical concerns, and latest vaccinations help us prep the perfect spa day.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews Section -->
+      <section id="testimonials" class="section">
+        <h2 class="section-title">Reviews</h2>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="card-body">
+              <p style="font-style: italic; margin-bottom: 1rem;">
+                "BestBuddies gave my dog the best grooming experience! Professional, caring, and affordable."
+              </p>
+              <p><strong>- Sarah M.</strong></p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <p style="font-style: italic; margin-bottom: 1rem;">
+                "My cat usually hates grooming, but the team here made it stress-free. Highly recommend!"
+              </p>
+              <p><strong>- Michael T.</strong></p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <p style="font-style: italic; margin-bottom: 1rem;">
+                "Excellent service! My pet always comes back looking and feeling great. Worth every penny!"
+              </p>
+              <p><strong>- Emily R.</strong></p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 BestBuddies Pet Grooming. All rights reserved.</p>
+      <p>Premium grooming services for your beloved pets</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function handleBookNow() {
+      event.preventDefault();
+      const user = getCurrentUser();
+      if (user) {
+        window.location.href = 'booking.html';
+      } else {
+        window.location.href = 'signup.html';
+      }
+    }
+  </script>
+</body>
+</html>
+
